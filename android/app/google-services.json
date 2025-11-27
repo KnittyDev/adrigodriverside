@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "542416576763",
+    "project_id": "adrigo-7d767",
+    "storage_bucket": "adrigo-7d767.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542416576763:android:f1a74c35043ee479a2905e",
+        "android_client_info": {
+          "package_name": "com.montenegrodriverapp.adridriver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtvSNbOnAu_XSun3p2joWwzoToHgBFzvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542416576763:android:8faede99b9e44c5ea2905e",
+        "android_client_info": {
+          "package_name": "com.montenegrodriverapp.adridriver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtvSNbOnAu_XSun3p2joWwzoToHgBFzvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542416576763:android:cb079939df324e66a2905e",
+        "android_client_info": {
+          "package_name": "com.montenegrodriverapp.adridriver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtvSNbOnAu_XSun3p2joWwzoToHgBFzvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
